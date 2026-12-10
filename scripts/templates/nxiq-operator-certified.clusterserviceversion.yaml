@@ -274,7 +274,7 @@ spec:
 
     ```yaml
     iq:
-      licenseSecret: bXkgc2FtcGxlIGxpY2Vuc2U=
+      licenseSecret: <base64-encoded license file>
     ```
 
     Specify the `licenseFile` path in `iq.configYaml` as:
