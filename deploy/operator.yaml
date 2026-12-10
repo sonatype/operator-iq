@@ -18,7 +18,7 @@ spec:
       containers:
         - name: nxiq-operator-certified
           # Replace this with the built image name
-          image: registry.connect.redhat.com/sonatype/nxiq-operator-certified@sha256:5cbbda2a531d17874820f1c78155a89d59bbac50777e0c28cf5bc21e09238107
+          image: registry.connect.redhat.com/sonatype/nxiq-operator-certified@sha256:ab1cfc2bf8e1e23cd72f536eb1c91ad62c8d79de12ce0ceff60218ab0cf5229a
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false
@@ -40,4 +40,4 @@ spec:
             - name: OPERATOR_NAME
               value: "nxiq-operator-certified"
             - name: RELATED_IMAGE_IQ
-              value: registry.connect.redhat.com/sonatype/nexus-iq-server@sha256:a5c9ef3825dd8b1d2318d9192db2eea86cce59336c09e076e324aed493a87400
+              value: registry.connect.redhat.com/sonatype/nexus-iq-server@sha256:431222128853ff374e3f02102e9af15327152c0119c175541c7e9b5bcfdb51ba
